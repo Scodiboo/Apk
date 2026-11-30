@@ -1,0 +1,6 @@
+{
+  "name": "AirTouch",
+  "description": "Hands-free air gesture controller for scrolling, tapping, back, home, and recent apps via front camera vision and Android accessibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
